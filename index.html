@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Doraemon Surprise 🎂</title>
+<meta name="description" content="A little Doraemon-themed birthday surprise, made just for you.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#dff3ff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d2233" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%230096e0'/%3E%3Ccircle cx='50' cy='58' r='30' fill='white'/%3E%3Ccircle cx='50' cy='70' r='8' fill='%23ffd23f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="dora" viewBox="0 0 200 210">
+<circle cx="100" cy="95" r="80" fill="#0096e0" stroke="#12324a" stroke-width="4"/>
+<ellipse cx="100" cy="115" rx="60" ry="55" fill="#fff"/>
+<ellipse cx="82" cy="62" rx="20" ry="25" fill="#fff" stroke="#12324a" stroke-width="3"/>
+<ellipse cx="118" cy="62" rx="20" ry="25" fill="#fff" stroke="#12324a" stroke-width="3"/>
+<circle cx="90" cy="66" r="6" fill="#12324a"/><circle cx="110" cy="66" r="6" fill="#12324a"/>
+<circle cx="100" cy="88" r="10" fill="#e8332a" stroke="#12324a" stroke-width="2"/>
+<path d="M100 98v30" stroke="#12324a" stroke-width="3"/>
+<path d="M60 105l-32-8M60 115h-34M60 125l-32 8M140 105l32-8M140 115h34M140 125l32 8" stroke="#12324a" stroke-width="3"/>
+<path d="M62 125q38 40 76 0" fill="#e8332a" stroke="#12324a" stroke-width="3"/>
+<rect x="45" y="168" width="110" height="14" rx="7" fill="#e8332a" stroke="#12324a" stroke-width="3"/>
+<circle cx="100" cy="190" r="11" fill="#ffd23f" stroke="#12324a" stroke-width="3"/>
+</symbol></defs></svg>
+
+<!-- SCREEN 1 -->
+<section class="screen on" id="s1">
+  <svg class="dora" viewBox="0 0 200 210" aria-hidden="true"><use href="#dora"/></svg>
+  <h1 id="q">Are you really excited? 🤩<br>Do you want to see this?</h1>
+  <div id="btns"><button id="yes">Yes 😍</button><button class="no" id="no">No 😒</button></div>
+</section>
+
+<!-- SCREEN 2 -->
+<section class="screen" id="s2">
+  <h1 id="menuTitle">Pick a Doraemon pocket! 🎁</h1>
+  <div class="cards">
+    <div class="card" data-open="m1" role="button" tabindex="0"><svg viewBox="0 0 200 210" aria-hidden="true"><use href="#dora"/></svg><div><b>🎂 Make a Wish</b><br>Cake &amp; birthday song</div></div>
+    <div class="card" data-open="m2" role="button" tabindex="0"><svg viewBox="0 0 200 210" aria-hidden="true"><use href="#dora"/></svg><div><b>📸 Memories</b><br>Our photos &amp; videos</div></div>
+    <div class="card" data-open="m3" role="button" tabindex="0"><svg viewBox="0 0 200 210" aria-hidden="true"><use href="#dora"/></svg><div><b>📖 Diary</b><br>Words from my heart</div></div>
+    <div class="card" data-open="m4" role="button" tabindex="0"><svg viewBox="0 0 200 210" aria-hidden="true"><use href="#dora"/></svg><div><b>💌 Love Letter</b><br>Scroll &amp; read slowly</div></div>
+  </div>
+</section>
+
+<!-- CAKE -->
+<div class="modal" id="m1"><div class="box"><button class="x" data-close aria-label="Close">✕</button>
+  <h1>Make a wish ✨</h1>
+  <svg class="cake" viewBox="0 0 200 180" aria-hidden="true">
+    <rect x="30" y="90" width="140" height="70" rx="10" fill="#f6a5c0" stroke="#12324a" stroke-width="3"/>
+    <path d="M30 100q17 18 35 0t35 0 35 0 35 0v-10H30z" fill="#fff" stroke="#12324a" stroke-width="3"/>
+    <g id="candles"><rect x="60" y="60" width="8" height="30" fill="#ffd23f" stroke="#12324a" stroke-width="2"/><rect x="96" y="60" width="8" height="30" fill="#0096e0" stroke="#12324a" stroke-width="2"/><rect x="132" y="60" width="8" height="30" fill="#e8332a" stroke="#12324a" stroke-width="2"/>
+    <g class="flame"><ellipse cx="64" cy="50" rx="6" ry="10" fill="#ff9d00"/><ellipse cx="100" cy="50" rx="6" ry="10" fill="#ff9d00"/><ellipse cx="136" cy="50" rx="6" ry="10" fill="#ff9d00"/></g></g>
+  </svg>
+  <p id="wishTxt">Close your eyes, make a wish, then tap the button 🌟</p>
+  <button class="gold" id="wishBtn">🎶 Make a wish &amp; blow!</button>
+</div></div>
+
+<!-- MEMORIES -->
+<div class="modal" id="m2"><div class="box"><button class="x" data-close aria-label="Close">✕</button>
+  <h1 data-ed contenteditable="true" id="memTitle">Our Memories 💙</h1>
+  <div class="grid" id="memGrid"></div>
+  <small>Tap any box to add or replace a photo / video</small>
+</div></div>
+
+<!-- DIARY -->
+<div class="modal" id="m3"><div class="box"><button class="x" data-close aria-label="Close">✕</button>
+  <div class="book" id="book">
+    <label class="pic"><input type="file" accept="image/*" id="dPic"><img id="dImg" alt="" hidden><span id="dPh">📷 Tap to add photo</span></label>
+    <div class="txt" data-ed id="dTxt" contenteditable="true"></div>
+  </div>
+  <div class="nav"><button id="prev" aria-label="Previous page">◀</button><span id="pg"></span><button id="next" aria-label="Next page">▶</button></div>
+  <div style="margin-top:6px"><button class="gold play" id="playSym" title="Play song">▶</button></div>
+  <small>Tap the text to edit it. Tap the photo box to change the photo.</small>
+</div></div>
+
+<!-- LETTER -->
+<div class="letter" id="m4"><button class="x lx" data-close aria-label="Close">✕</button><div id="lbox"></div></div>
+
+<div id="tb">
+  <button id="edtog">✅ Done editing</button>
+  <button id="bgtog">🎵 Music ON</button>
+  <button id="themeToggle" title="Switch theme">🌓 Auto</button>
+  <label class="editonly">🎼 Replace theme<input type="file" accept="audio/*" id="bgFile"></label>
+  <label class="editonly">🎧 Replace song<input type="file" accept="audio/*" id="songFile2"></label>
+</div>
+
+<!-- PLAY ASK -->
+<div class="modal" id="ask"><div class="box">
+  <h1>Play the song? 🎵</h1>
+  <p id="songName"></p>
+  <label class="btn gold editonly" style="display:inline-block">🎧 Choose song file<input type="file" accept="audio/*" id="songFile" hidden></label>
+  <div><button id="songYes">Yes, play ▶</button><button class="no" id="songNo">Not now</button></div>
+  <small>Add your song with "Choose song file" (or set SONG_URL in js/config.js).</small>
+</div></div>
+
+<!-- FINAL -->
+<div id="final"><svg class="dora" viewBox="0 0 200 210" aria-hidden="true"><use href="#dora"/></svg>
+  <h1 id="finalTxt">Love you ❤️<br>Happy 21 🎂</h1>
+  <button id="again">Back to surprises</button></div>
+
+<audio id="song" preload="auto"></audio>
+
+<noscript>This page needs JavaScript turned on to show the surprise. 💙</noscript>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
